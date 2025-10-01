@@ -1,0 +1,154 @@
+﻿/* /*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: 
+   Date:   
+   
+   Filename: lake_styles.css
+
+*/
+
+
+@font-face {
+   font-family: "champagne";
+   src: url('cac_champagne.ttf');
+   src: url('cac_champagne.woff');
+}
+
+@font-face {
+   font-family: "DobkinPlain";
+   src: url('DobkinPlain.ttf');
+   src: url('DobkinPlain.woff');
+} 
+
+body > header > nav {
+   background-color: rgba(215, 241, 13, 0.523);
+   font-size: larger;
+   height: 25px;
+}
+body > header > nav > ul > li > a {
+   color: rgba(73, 16, 123, 0.896);
+   text-decoration: none;
+}
+
+body > section#leftcol {
+   color: white;
+   background-color: rgba(186, 133, 36, 0.601);
+   margin: 0;
+   width: 70%;
+   height: 1138px;
+}
+
+
+body > section#leftcol > h1 {
+   font-family: champagne;
+   font-size: 50px;
+   padding-left: 10px;
+   margin: 0;
+}
+
+body > section#leftcol > p {
+   padding-left: 15px;
+   padding-right: 15px;
+   font-size: 17px;
+}
+
+body > section#leftcol > aside:first-of-type {
+   background-color: pink;
+   height: 225px;
+}
+
+body > section#leftcol > aside:last-of-type {
+   background-color: paleturquoise;
+   padding-left: 0;
+   height: 330px
+}
+
+body > section#leftcol > aside {
+   padding-left: 10px;
+   padding-right: 10px;
+}
+
+body > section#leftcol > aside > h1 {
+   text-align: center;
+   font-size: 30px;
+   color: black;
+   font-family: champagne;
+   margin: 12px;
+}
+
+body > section#leftcol > aside > h2 {
+   font-size: 20px;
+   text-align: left;
+   padding-left: 5px;
+}
+
+body > section#leftcol > aside > ul {
+   list-style-type: square;
+   font-size: 15px;
+   text-align: left;
+   padding-left: 23px;
+}
+
+body > section#leftcol > aside  a {
+   color:rgba(210, 29, 168, 0.703);
+   font-size: 15px;
+}
+
+body > section#leftcol > aside > p {
+   list-style-type: square;
+   font-size: 15px;
+   text-align: left;
+   padding-left: 15px;   
+}
+
+body > section#rightcol {
+   background-color: rgba(165, 74, 165, 0.514);
+   width: 30%;
+   height: 1138px;
+   margin: 0;
+}
+
+body > section#rightcol > nav > h2 {
+   font-family: DobkinPlain;
+   padding-left: 30px;
+   font-size: 30px;
+}
+
+body > section#rightcol > nav > ul {
+   list-style-type: none;
+   padding-left: 45px;
+   font-size: 14px;
+}
+
+body > section#rightcol > nav > ul > li > a {
+   color: rgba(58, 14, 97, 0.658);
+   text-decoration: none;
+}
+
+body > section#rightcol > blockquote {
+   font-size: 17px;
+   color: rgba(164, 25, 25, 0.786);
+   font-weight: 500;
+   padding-top: 80px;
+}
+
+body > section#rightcol > blockquote::before{
+   content: "“";
+   font-size: 30px;
+}
+
+body > section#rightcol > blockquote::after {
+   content: "”";
+   font-size: 30px;
+}
+
+body > footer {
+   color: white;
+   background-color: rgba(41, 2, 2, 0.842);
+   text-align: center;
+   font-family: sans-serif;
+}
